@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Junglee Auto Poster</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Junglee Auto Posting Tool</h1>
+
+<div id="login-status">Checking login...</div>
+
+<div id="tweets-container"></div>
+
+<div class="center-row">
+  <button id="add-tweet">+ Add Tweet</button>
+</div>
+
+<hr>
+
+<h3>Upload Timings</h3>
+<div id="timings">
+  <button data-time="1">1h</button>
+  <button data-time="2">2h</button>
+  <button data-time="3">3h</button>
+  <button data-time="6">6h</button>
+  <button data-time="12">12h</button>
+  <input type="number" id="custom-time" placeholder="Custom (hrs)" max="12">
+</div>
+
+<div class="center-row">
+  <button id="start-btn">START</button>
+</div>
+
+<p id="running-text"></p>
+
+<hr>
+
+<h3>Status</h3>
+<div id="status"></div>
+
+<hr>
+
+<h3>Past Orders</h3>
+<div id="history"></div>
+<div class="center-row">
+  <button id="clear-history">Clear History</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
